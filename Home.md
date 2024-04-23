@@ -2,7 +2,7 @@
 
 
 ## Here's how it works: 
-Money4Band leverages containerized versions of popular bandwidth-sharing applications like Honeygain, EarnApp, IPRoyal Pawns, and more, allowing you to seamlessly earn USD or crypto simply by sharing your unused bandwidth while you work or play.
+Wifi Cashbot will leverage containerized versions of popular bandwidth-sharing applications like Honeygain, EarnApp, IPRoyal Pawns, and more, allowing you to seamlessly earn USD or crypto simply by sharing your unused bandwidth while you work or play.
 
 ### Safety and Security: 
 We take your privacy and security seriously. Wifi Cashbot uses isolated container environments to run these apps, ensuring that your online activities are protected.
