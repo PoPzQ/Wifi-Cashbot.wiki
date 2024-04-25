@@ -1,4 +1,4 @@
-**Tired of watching unused internet bandwidth go to waste? Wifi Cashbot is your gateway to transforming that wasted potential into a constant stream of passive income.**
+**Tired of watching unused internet bandwidth go to waste? Wifi Cashbot is the one of the best gateways to transforming that wasted potential into a constant stream of passive income.**
 
 
 ## Here's how it works: 
